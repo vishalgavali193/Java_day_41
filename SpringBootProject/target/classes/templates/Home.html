@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Demo Page</title>
+</head>
+
+<body>
+
+    <!-- Message -->
+    <p th:text="${message}"></p>
+
+    <!-- Input field -->
+    <input type="text" th:value="${name}" />
+
+    <!-- Link -->
+    <a th:href="@{/home}">Go Home</a>
+
+    <!-- List -->
+    <ul>
+        <li th:each="item : ${itemList}" th:text="${item}"></li>
+    </ul>
+
+    
+    <p th:if="${age > 18}">Adult</p>
+    <p th:if="${age <= 18}">Minor</p>
+
+</body>
+</html>
